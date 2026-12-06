@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>BrowserBox</Name>
+  <Repository>ghcr.io/browserbox/browserbox:latest</Repository>
+  <Registry>https://github.com/browserbox/browserbox/pkgs/container/browserbox</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://browserbox.io/go/cat-unraid?to=evaluate</Support>
+  <Project>https://browserbox.io/go/cat-unraid?to=evaluate</Project>
+  <Overview>BrowserBox is a remote browser you host yourself: the web page runs in the container and only a rendered view reaches your device. It is commercial software. You need your own BrowserBox license key (bring your own license); the container will not start without it. BrowserBox needs HTTPS with a hostname you control and four TCP ports (8886-8889). Put a reverse proxy or certificates in front of it as described in the template README.</Overview>
+  <Category>Tools: Network:Web</Category>
+  <WebUI>https://[IP]:[PORT:8888]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/browserbox/unraid-templates/main/browserbox.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/browserbox/unraid-templates/main/browserbox.png</Icon>
+  <ExtraParams>--shm-size=1g --cap-add=SYS_NICE --stop-timeout 300</ExtraParams>
+  <PostArgs/>
+  <License>Commercial, bring your own license (https://browserbox.io/go/cat-unraid?to=evaluate)</License>
+  <Requires>A BrowserBox license key and a hostname with a TLS certificate (or a reverse proxy that terminates HTTPS for ports 8886-8889).</Requires>
+  <Config Name="License key" Target="LICENSE_KEY" Default="" Mode="" Description="Your BrowserBox license key (eight groups of four letters or digits). Required." Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="Accept terms" Target="BBX_TEST_AGREEMENT" Default="true" Mode="" Description="Set to true to accept the BrowserBox terms." Type="Variable" Display="always" Required="true" Mask="false">true</Config>
+  <Config Name="Hostname" Target="BBX_HOSTNAME" Default="" Mode="" Description="The public hostname that resolves to this server and matches your certificate." Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="TLS mode" Target="BBX_TLS_MODE" Default="external" Mode="" Description="external: a reverse proxy terminates HTTPS for ports 8886-8889 (the container serves plain HTTP). provided: mount fullchain.pem and privkey.pem at /run/browserbox-certs." Type="Variable" Display="always" Required="true" Mask="false">external</Config>
+  <Config Name="Main port" Target="PORT" Default="8888" Mode="" Description="Main BrowserBox port. Audio, documents and DevTools use the three adjacent ports." Type="Variable" Display="advanced" Required="true" Mask="false">8888</Config>
+  <Config Name="Audio port" Target="8886" Default="8886" Mode="tcp" Description="Audio service." Type="Port" Display="always" Required="true" Mask="false">8886</Config>
+  <Config Name="Documents port" Target="8887" Default="8887" Mode="tcp" Description="Documents service." Type="Port" Display="always" Required="true" Mask="false">8887</Config>
+  <Config Name="Main port (web UI)" Target="8888" Default="8888" Mode="tcp" Description="BrowserBox main service." Type="Port" Display="always" Required="true" Mask="false">8888</Config>
+  <Config Name="DevTools port" Target="8889" Default="8889" Mode="tcp" Description="Authenticated DevTools service." Type="Port" Display="always" Required="true" Mask="false">8889</Config>
+  <Config Name="Certificates (provided mode only)" Target="/run/browserbox-certs" Default="/mnt/user/appdata/browserbox/certs" Mode="ro" Description="Folder with fullchain.pem and privkey.pem. Only used when TLS mode is provided." Type="Path" Display="advanced" Required="false" Mask="false">/mnt/user/appdata/browserbox/certs</Config>
+  <Config Name="Data" Target="/home/bbuser" Default="/mnt/user/appdata/browserbox/home" Mode="rw" Description="Persistent BrowserBox home: policy, profiles and settings." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/browserbox/home</Config>
+</Container>

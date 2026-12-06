@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>BrowserBox template for Unraid. BrowserBox requires a license key and HTTPS. See the repository for setup and support information.</Profile>
+  <Icon>https://raw.githubusercontent.com/browserbox/unraid-templates/main/browserbox.png</Icon>
+  <WebPage>https://github.com/BrowserBox/unraid-templates</WebPage>
+</CommunityApplications>
