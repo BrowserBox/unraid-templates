@@ -7,7 +7,7 @@
   <MyIP/>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
-  <Support>https://browserbox.io/go/cat-unraid?to=evaluate</Support>
+  <Support>https://github.com/BrowserBox/unraid-templates/issues</Support>
   <Project>https://browserbox.io/go/cat-unraid?to=evaluate</Project>
   <Overview>BrowserBox is a remote browser you host yourself: the web page runs in the container and only a rendered view reaches your device. It is commercial software. You need your own BrowserBox license key (bring your own license); the container will not start without it. BrowserBox needs HTTPS with a hostname you control and four TCP ports (8886-8889). Put a reverse proxy or certificates in front of it as described in the template README.</Overview>
   <Category>Tools: Network:Web</Category>
