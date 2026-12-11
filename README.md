@@ -1,6 +1,8 @@
 # BrowserBox on Unraid
 
-This repository contains a prepared Unraid template for the official BrowserBox container. BrowserBox is commercial software and requires a license key. Validated organizations can apply for a free 14-day evaluation at https://browserbox.io/go/cat-unraid?to=evaluate.
+This repository contains a prepared Unraid template for the official BrowserBox container.
+
+**Installed on Unraid and need a key?** BrowserBox will not start without one. A commercial license is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain. [**Get your product key**](https://browserbox.io/go/gh-unraid-readme-key?to=truenas)
 
 The template sets a persistent home, 1 GiB of shared memory, the SYS_NICE capability and four TCP ports. Set a hostname and provide HTTPS on ports 8886-8889 through a reverse proxy, or mount certificates and select provided TLS mode. The login link is written to `login.link` in the container home.
 
