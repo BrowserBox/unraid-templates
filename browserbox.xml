@@ -2,21 +2,21 @@
 <Container version="2">
   <Name>BrowserBox</Name>
   <Repository>ghcr.io/browserbox/browserbox:latest</Repository>
-  <Registry>https://github.com/browserbox/browserbox/pkgs/container/browserbox</Registry>
+  <Registry>https://github.com/BrowserBox/BrowserBox/pkgs/container/browserbox</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
   <Support>https://github.com/BrowserBox/unraid-templates/issues</Support>
-  <Project>https://browserbox.io/go/cat-unraid?to=evaluate</Project>
-  <Overview>BrowserBox is a remote browser you host yourself: the web page runs in the container and only a rendered view reaches your device. It is commercial software. You need your own BrowserBox license key (bring your own license); the container will not start without it. BrowserBox needs HTTPS with a hostname you control and four TCP ports (8886-8889). Put a reverse proxy or certificates in front of it as described in the template README.</Overview>
+  <Project>https://github.com/BrowserBox/BrowserBox</Project>
+  <Overview>BrowserBox is a remote browser you host yourself. The web page runs inside the container and only a rendered view reaches your device, so you can open untrusted sites, internal tools or a kiosk session without touching the browser on your own machine.[br][br]It needs a product key. BrowserBox is commercial software and the container will not start without one. A commercial license is $119 per seat per year. To try it first: $20 per seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain. Get a key: https://browserbox.io/go/ca-unraid-template-key?to=truenas[br][br]It needs HTTPS. Set a hostname that resolves to your server, then either put a reverse proxy in front of TCP ports 8886-8889 (TLS mode external, the default) or mount fullchain.pem and privkey.pem and set TLS mode to provided. Plan on 1 GiB of shared memory, which the template sets. The login link is written to login.link in the Data folder.</Overview>
   <Category>Tools: Network:Web</Category>
   <WebUI>https://[IP]:[PORT:8888]/</WebUI>
-  <TemplateURL>https://raw.githubusercontent.com/browserbox/unraid-templates/main/browserbox.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/browserbox/unraid-templates/main/browserbox.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/BrowserBox/unraid-templates/main/browserbox.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/BrowserBox/unraid-templates/main/browserbox.png</Icon>
   <ExtraParams>--shm-size=1g --cap-add=SYS_NICE --stop-timeout 300</ExtraParams>
   <PostArgs/>
-  <License>Commercial, bring your own license (https://browserbox.io/go/cat-unraid?to=evaluate)</License>
+  <License>Commercial. Bring your own license key.</License>
   <Requires>A BrowserBox license key and a hostname with a TLS certificate (or a reverse proxy that terminates HTTPS for ports 8886-8889).</Requires>
   <Config Name="License key" Target="LICENSE_KEY" Default="" Mode="" Description="Your BrowserBox license key (eight groups of four letters or digits). Required." Type="Variable" Display="always" Required="true" Mask="true"/>
   <Config Name="Accept terms" Target="BBX_TEST_AGREEMENT" Default="true" Mode="" Description="Set to true to accept the BrowserBox terms." Type="Variable" Display="always" Required="true" Mask="false">true</Config>

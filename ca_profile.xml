@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <CommunityApplications>
-  <Profile>BrowserBox template for Unraid. BrowserBox requires a license key and HTTPS. See the repository for setup and support information.</Profile>
-  <Icon>https://raw.githubusercontent.com/browserbox/unraid-templates/main/browserbox.png</Icon>
+  <Profile>DOSAYGO publishes BrowserBox, a remote browser you host yourself: pages run in the container and only a rendered view reaches your device. This repository holds the Unraid template for it. BrowserBox is commercial software and needs a product key to start: $119 per seat per year, or a trial first ($20 per seat for 7 days with any email, refunded when you buy; $5 for 14 days with a company domain). Get a key: https://browserbox.io/go/ca-unraid-template-key?to=truenas -- It also needs HTTPS on a hostname you control. Setup is in the repository README. Support: https://github.com/BrowserBox/unraid-templates/issues</Profile>
+  <Icon>https://raw.githubusercontent.com/BrowserBox/unraid-templates/main/browserbox.png</Icon>
   <WebPage>https://github.com/BrowserBox/unraid-templates</WebPage>
 </CommunityApplications>
