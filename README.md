@@ -1,10 +1,10 @@
 # BrowserBox on Unraid
 
-**Installed on Unraid and need a key?** [**Get your product key**](https://browserbox.io/go/gh-unraid-readme-key?to=truenas). BrowserBox requires a valid license key to start. A commercial license is $119/seat/year. Three evaluation options are available on `browserbox.io/evaluate`:
+**Installed on Unraid and need a key?** [**Get your product key**](https://browserbox.io/go/gh-unraid-readme-key?to=truenas). BrowserBox requires a valid license key to start. A commercial license is $149/seat/year. Three evaluation options are available on `browserbox.io/evaluate`:
 
 - **Free 14-day organization evaluation:** for validated organizations applying with a work email on their own domain (up to 2 concurrent sessions, reviewed, no payment details required).
 - **$5 instant 14-day company-domain evaluation:** 2 concurrent sessions for eligible company domains, including a $5 promo code toward a commercial license.
-- **$20/seat 7-day paid evaluation:** available with any email address; the evaluation fee is refunded after a commercial license payment clears (otherwise all sales are final).
+- **$29/seat 7-day paid evaluation:** available with any email address; the evaluation fee is refunded after a commercial license payment clears (otherwise all sales are final).
 
 ## Installing
 
