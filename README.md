@@ -12,11 +12,11 @@ BrowserBox is listed in **Unraid Community Applications**: open the **Apps** tab
 
 If you prefer a manual install, use `browserbox.xml` from this repository as an Unraid template for the official BrowserBox container.
 
-The template sets a persistent home, 1 GiB of shared memory, the `SYS_NICE` capability, and four TCP ports. Set a hostname and provide HTTPS on ports 8886-8889 through a reverse proxy, or mount certificates and select provided TLS mode. The login link is written to `login.link` in the container home.
+The template sets a persistent home, 1 GiB of shared memory, the `SYS_NICE` capability, and four TCP ports. It also sets `--security-opt seccomp=unconfined`, because Docker's default system-call filter blocks Chromium's own sandbox. Set a hostname and provide HTTPS on ports 8886-8889 through a reverse proxy, or mount certificates and select provided TLS mode. The login link is written to `login.link` in the container home.
 
 ## Testing status
 
-The XML parses, the template is indexed in Community Applications, and the image has been checked up to its license gate. A live licensed installation on an Unraid host has not yet been tested.
+The template is indexed in Community Applications. On 2026-12-19 the `docker run` command built from this template started a healthy, licensed container on Ubuntu 24.04 and loaded a page. It has not yet been tested on an Unraid host.
 
 ## License
 
